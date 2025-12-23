@@ -1,0 +1,572 @@
+<!doctype html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width">
+    <script src='file:///android_asset/app.js'></script>
+    <script src="jquery-3.6.0.min.js" type="text/javascript" charset="utf-8"></script>
+</head>
+
+<script>
+    //Called after application is started.
+    function OnStart() {
+        app.ShowPopup("HTML Rocks!");
+       control.msg.visible()
+    }
+    //control.msg()
+</script>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.84.0">
+    <title>Offcanvas navbar template · Bootstrap v5.0</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/offcanvas-navbar/">
+    <link rel="stylesheet" href="sematic/semantic.min.css" type="text/css" media="all" />
+
+
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="css/styl.css" type="text/css" media="all" />
+
+<link rel="stylesheet" href="css/newPost.css" type="text/css" media="all" />
+    <style>
+    blue{
+        color: blue;
+        
+    }
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+@media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+        .d-scrl-y{
+            font-family: Monospace;
+            margin-inline: 5px;
+        }
+        .col {
+            margin-bottom: 10px;
+        }
+        .color-blue {
+            color: #0098FF;
+            font-weight: bold;
+        }
+        .nav.nav-underline>.nav-link {
+            border: 1px solid black;
+            transition: .5s;
+        }
+        .nav.nav-underline>.nav-link:hover {
+
+            background-color: #BCBCBC;
+            border-radius: 2px;
+            padding: 1rem;
+        }
+        main{
+            overflow-y: scroll;
+            max-height: 5000;
+        }
+        .collection {
+
+  margin: 0.5rem 0 1rem 0;
+
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.collection .collection-item {
+  background-color: #fff;
+  line-height: 1.5rem;
+  padding: 10px 20px;
+  margin: 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+.imgPost{
+    max-height: 350px;
+}
+    </style>
+
+
+    <!-- Custom styles for this template -->
+    <link href="offcanvas.css" rel="stylesheet">
+</head>
+<body onload="app.Start()"class="bg-light">
+
+<div class="videoView fixed-top">
+videoView
+</div>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark" aria-label="Main navigation">
+        <div class="container-fluid">
+            <div class="nav-scroller bg-body shadow-sm">
+                <nav class="nav nav-underline" aria-label="Secondary navigation">
+                    <label id="idPub"class="nav-link">
+
+                        <i class="home icon"></i>
+                    </label>
+
+                    <label id="idMsg" onclick=""class="nav-link">
+                        <i class="mail icon"></i>
+                        <span class="badge bg-light text-dark rounded-pill align-text-bottom">+99</span>
+                    </label>
+                    <label id="idNotf" for="" class="nav-link">
+                        <i class="bell icon"></i>
+                        <span class="badge bg-light text-dark rounded-pill align-text-bottom">+99</span>
+                    </label>
+                    <label id="idMusic" for=""class="nav-link">
+                        <i class="music icon">
+                        </i>
+                    </label>
+                    <label id="idCode"for="" class="nav-link">
+                        <i class="code icon"></i>
+                    </label>
+                    <label class="nav-link" id="navbarSideCollapse" aria-label="Toggle navigation">
+                        <i class="bars icon"></i>
+                    </label>
+                </nav>
+            </div>
+
+
+
+            <!--
+            Menu Bar
+            -->
+
+            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
+                <div class="perfil">
+
+                </div>
+
+
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li onclick="ll()" class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Notifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Profile</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Switch account</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="dropdown01" data-bs-toggle="dropdown" aria-expanded="false">Settings</a>
+                        <ul class="dropdown-menu" aria-labelledby="dropdown01">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--MAIN
+    #Começa a Lista de Publicacoes
+    -->
+
+<style type="text/css" media="all">
+  .col, .imgPost{
+      
+      box-shadow: 0px 0px 5px 0.5px #939393;
+  }
+
+  .videoView{
+      position: sticky;
+      background-color: black;
+      width:100%;
+      height: 40%;
+      margin: auto;
+      top: 23px;
+     border: 1px solid red;
+     color: #fff;
+     
+      
+  }
+  
+  
+  .videoView > .div{
+      margin: 5px;
+      width: 95%;
+      height: 100%;
+      background-color:;
+      position: static;
+      
+  }
+</style>
+
+
+
+
+    <main class="container">
+        <section id="pubList" class="">
+            
+        <i class="left icon"></i>
+        <div class="d-flex align-items-center p-3 my-3 text-white bg-purple rounded shadow-sm">
+            <img class="me-3" src="h.jpg" alt="" width="48" height="38">
+            <div class="lh-1">
+                <h1 class="h6 mb-0 text-white lh-1">Herk</h1>
+                <small>Since 2022</small>
+            </div>
+        </div>
+        
+    </div>
+    
+    
+    <div class="col" onclick="aaa()">
+        <div class="d-flex align-items-center">
+            <img class="me-3" width="49" height="45" src="x.png" alt="" />
+            <div class="lh-1">
+                <h1 class="h6 mb-0  lh-1">Herk</h1>
+                <small class="color-blue">online</small>
+            </div>
+        </div>
+
+
+        <div class="card shadow-sm">
+            <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c" /><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+
+            <div class="card-body">
+                <p class="card-text">
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="d-flex">
+                        <div class="ui labeled button" tabindex="0">
+                            <div class="ui red button">
+                                <i class="heart icon"></i>
+                            </div>
+                            <a class="ui basic red left pointing label"> 0</a>
+                        </div>
+                        
+                        
+                        <div class="ui labeled button" tabindex="0">
+                            <div class="ui basic blue button">
+                                <i class="fork icon"></i> 0
+                            </div>
+                            <label class="ui basic left pointing blue label"><i class="comments icon"></i>  o</label>
+                        </div>
+                        
+                        
+                        <div type="" class="ui primary button">
+                            <i class="share icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col">
+        <div class="d-flex align-items-center">
+            <img class="me-3" width="49" height="45" src="x.png" alt="" />
+            <div class="lh-1">
+                <h1 class="h6 mb-0  lh-1">Herk</h1>
+                <small class="color-blue">online</small>
+            </div>
+        </div>
+
+
+        <div class="card shadow-sm">
+            <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c" /><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+
+            <div class="card-body">
+                <p class="card-text">
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="d-flex">
+                        <div class="ui labeled button" tabindex="0">
+                            <div class="ui red button">
+                                <i class="heart icon"></i>
+                            </div>
+                            <a class="ui basic red left pointing label"> 0</a>
+                        </div>
+                        
+                        
+                        <div class="ui labeled button" tabindex="0">
+                            <div class="ui basic blue button">
+                                <i class="fork icon"></i> 0
+                            </div>
+                            <label class="ui basic left pointing blue label"><i class="comments icon"></i>  o</label>
+                        </div>
+                        
+                        
+                        <div type="" class="ui primary button">
+                            <i class="share icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+</section>
+
+    
+</div>
+
+
+
+
+  <div class="contentView" id="msgList">
+      
+      <div class="userListMsg">
+          
+<ul class="collection">
+    <li onclick="control.newMsg.visible(491)" class="collection-item avatar">
+      <img src="h.jpg" alt="" class="circle">
+      <span class="title">Augusto Neves</span>
+      <p><small>Online</small><br />
+     <small><strong>Tubem?</strong></small>
+      </p>
+      <a href="#!" class="secondary-content"><i class="material-icons">5</i></a>
+    </li>
+    
+        <li onclick="control.newMsg.visible(500)" class="collection-item avatar align-items-center">
+      <img src="h.jpg" alt="" class="circle">
+      <span class="title">Augusto Neves</span>
+      <p><small>Online</small><br />
+      <small>eu: Ola como esta?</small></p>
+      <span class="secondary-content"> 9</span>
+    </li>
+    </ul>
+<style type="text/css" media="all">
+    #newMsg{
+
+    }
+    
+</style>
+</div>
+
+  <div class="contentView" id="newMsg">
+            <div class="d-flex  align-items-center p-3 my-3 text-white bg-purple rounded shadow-sm">
+            <img class="me-3" src="h.jpg" alt="" width="48" height="38">
+            <div class="lh-1">
+                <h1 id="idConta"class="h6 mb-0 text-white lh-1">Herk</h1>
+                <small>online</small>
+            </div>
+        </div>
+<div class="messagens">
+    
+
+    <div class="re"><p class="msg_recebida" for="">Ola!<label class="data_recebida" for="">15/05</label></p></div>
+    
+    
+    <div class="ev"><p class="msg_enviada" for="">Oy. como esta?😕<label class="data_enviada" for="">15/05</label></p></div>'
+
+
+    <div class="re"><p class="msg_recebida" for="">Bem e vc?<label class="data_recebida" for="">15/05</label></p></div><div class="ev"><p class="msg_enviada" for="">Tambem, novidades?<label class="data_enviada" for="">15/05</label></p></div>'
+    
+    <div class="re"><p class="msg_recebida" for="">Bem e vc?<label class="data_recebida" for="">15/05</label></p></div><div class="ev"><p class="msg_enviada" for="">Tambem, novidades?<label class="data_enviada" for="">15/05</label></p></div>'
+    
+    <div class="re"><p class="msg_recebida" for="">Bem e vc?<label class="data_recebida" for="">15/05</label></p></div><div class="ev"><p class="msg_enviada" for="">Tambem, novidades?<label class="data_enviada" for="">15/05</label></p></div>
+        
+    <div class="re"><p class="msg_recebida" for="">Bem e vc?<label class="data_recebida" for="">15/05</label></p></div><div class="ev"><p class="msg_enviada" for="">Tambem, novidades?<label class="data_enviada" for="">15/05</label></p></div>
+        </div>
+<div class="">
+    
+    <form class="d-flex   frmSend" action="#" onsubmit="return false"accept-charset="">
+    <textarea name="" id="" rows="" cols="50"></textarea> 
+    <button class="" type=""><i class="send icon"></i></button>
+    </form>
+</div>
+  
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div id="notfList" class="contentView">
+    
+
+<div class="my-3 p-3 bg-body rounded shadow-sm">
+    <h6 class="border-bottom pb-2 mb-0">Recent updates</h6>
+ <div class="d-flex text-muted pt-3">
+        <svg class="bd-placeholder-img flex-shrink-0 me-2 rounded" width="32" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 32x32" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#e83e8c" /><text x="50%" y="50%" fill="#e83e8c" dy=".3em">32x32</text></svg>
+
+        <p class="pb-3 mb-0 small lh-sm border-bottom">
+            <strong class="d-block text-gray-dark">@username</strong>
+            Some more representative placeholder content, related to this other user. Another status update, perhaps.
+        </p>
+    </div>
+    <div class="d-flex text-muted pt-3">
+        <svg class="bd-placeholder-img flex-shrink-0 me-2 rounded" width="32" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 32x32" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#6f42c1" /><text x="50%" y="50%" fill="#6f42c1" dy=".3em">32x32</text></svg>
+
+        <p class="pb-3 mb-0 small lh-sm border-bottom">
+            <strong class="d-block text-gray-dark">@username</strong>
+            This user also gets some representative placeholder content. Maybe they did something interesting, and you really want to highlight this in the recent updates.
+        </p>
+    </div>
+    <small class="d-block text-end mt-3">
+        <a href="#">All updates</a>
+    </small>
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="contentView" id="musicList">
+    
+
+
+
+<div class="my-3 p-3 bg-body rounded shadow-sm">
+    <h6 class="border-bottom pb-2 mb-0">Suggestions</h6>
+    <div class="d-flex text-muted pt-3">
+        <svg class="bd-placeholder-img flex-shrink-0 me-2 rounded" width="32" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 32x32" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#007bff" /><text x="50%" y="50%" fill="#007bff" dy=".3em">32x32</text></svg>
+
+        <div class="pb-3 mb-0 small lh-sm border-bottom w-100">
+            <div class="d-flex justify-content-between">
+                <strong class="text-gray-dark">Full Name</strong>
+                <a href="#">Follow</a>
+            </div>
+            <span class="d-block">@username</span>
+        </div>
+    </div>
+    <div class="d-flex text-muted pt-3">
+        <svg class="bd-placeholder-img flex-shrink-0 me-2 rounded" width="32" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 32x32" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#007bff" /><text x="50%" y="50%" fill="#007bff" dy=".3em">32x32</text></svg>
+
+        <div class="pb-3 mb-0 small lh-sm border-bottom w-100">
+            <div class="d-flex justify-content-between">
+                <strong class="text-gray-dark">Full Name</strong>
+                <a href="#">Follow</a>
+            </div>
+            <span class="d-block">@username</span>
+        </div>
+    </div>
+    <div class="d-flex text-muted pt-3">
+        <svg class="bd-placeholder-img flex-shrink-0 me-2 rounded" width="32" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 32x32" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#007bff" /><text x="50%" y="50%" fill="#007bff" dy=".3em">32x32</text></svg>
+
+        <div class="pb-3 mb-0 small lh-sm border-bottom w-100">
+            <div class="d-flex justify-content-between">
+                <strong class="text-gray-dark">Full Name</strong>
+                <a href="#">Follow</a>
+            </div>
+            <span class="d-block">@username</span>
+        </div>
+    </div>
+    <small class="d-block text-end mt-3">
+        <a href="#">All suggestions</a>
+    </small>
+</div>
+
+</div>
+
+
+
+
+
+
+<section class="contentView" id="idNewPost">
+
+    <form class="postForm" action="" method="get" accept-charset="utf-8">
+                <small class="d-scrl-y"id="fileName">file: sem ficheiro selecionado</small>
+       <div>
+           <textarea placeholder="Texto..." name="" value="Escrever texto aqui..." id="idTextarea" class="pubTextarea"rows="" cols=""></textarea>
+       </div> 
+        <div class="d-post d-flex">
+            
+            <label  class="fIUpload align-items-center"for="fileUpload">
+   <div class="btnSendPost ui labeled button" tabindex="0">
+                            <div class="ui basic blue button">
+            <i id="ficon" class="folder open outline icon"></i><br />
+            <b>
+            <small id="labelUpload">Upload Files</small>
+            </b>
+                            </div>
+                        </div>
+            </label>
+                        <label  class="fIUpload align-items-center"for="idTextarea">
+        <div class="btnSendPost ui labeled button" tabindex="0">
+                            <div class="ui basic blue button">
+                            <i class="write icon"></i>
+                            <small>Edit</small>
+                            </div>
+                        </div>
+
+            </label>
+            
+            
+            
+                        <label  class="fIUpload align-items-center"for="idSubmit">
+
+                 <div class="btnSendPost ui labeled button" tabindex="0">
+                            <div class="ui basic blue button">
+                                Post
+                            </div>
+                            <span class="ui basic left pointing blue label"><i class="send icon"></i>  </span>
+                        </div>
+
+
+            </label>
+            
+ <input type="submit" name="idSubmit" id="idSubmit" hidden="" value="" />
+            
+            
+            <hr />
+            <input hidden=""type="file" name="fileUpload" id="fileUpload" value="" />
+        </div>
+    </form>
+    
+</section>
+
+</main>
+
+
+<script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+<script src="sematic.semantic.js" type="text/javascript" charset="utf-8"></script>
+<script src="offcanvas.js"></script>
+<script src="control.js" type="text/javascript" charset="utf-8"></script>
+  <script src="file.js" type="text/javascript" charset="utf-8"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width">
+    <script src='file:///android_asset/app.js'></script>
+    <script src="index.js"></script>
+    <script src="req.js"></script>
+    <script src="send.js"></script>
+        <script src="jquery.min.js" type="text/javascript" charset="utf-8"></script>
+</head>
+
+<script>
+    //Called after application is started.
+    //app.LoadScript("req.js")
+    function OnStart() {
+        sendGetRequest()
+        //  app.LoadScript( "index.js" )
+
+        //app.ShowPopup( "HTML Rocks!" );
+        /*    alert()
+      var httpRequest = new XMLHttpRequest();
+      function sendGetRequest() {
+         httpRequest.onreadystatechange = writeContent;
+        //      alert(1)
+         httpRequest.open('GET', 'http://localhost:8080/crud/chat%20/msgView.php');
+         httpRequest.send();
+      }
+      function writeContent() {
+         if(httpRequest.readyState === 4) {
+            if(httpRequest.status == 200) {
+               var response = httpRequest.responseText;
+               document.getElementById("msg").innerHTML = response;
+               //alert(2)
+            } else {
+               alert('There was a problem with the request.');
+            }
+         } else {
+            // response not ready yet
+         }
+      }
+        sendGetRequest();
+        // l=app.CreateLayout( "Linear", "Horizontal" )
+    */
+    }
+</script>
+
+<style>
+</style>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/icones.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/icones1.css" type="text/css" media="all" />
+    <title>`substitute(Filename('', 'Page Title'), '^.', '\u&', '')`</title>
+    <style type="text/css" media="all">
+        .msg_nova {
+            display: flex;
+            background-color: #fff;
+        }
+        hide{
+            display: none;
+        }
+    </style>
+</head>
+<body onload="app.Start()">
+    <nav class="nav">
+        <button for="" class="btn_voltar"><span class="fi-rr-arrow-left"></span></button>
+        <img onclick=" sendGetReques()"src="p.jpg" class="perfil"alt="" />
+        <label class="nome" for="">Augusto Neves
+            <br />
+            <label class="online"for="">Online</label>
+
+        </label>
+
+        <span id="menu" onclick="start()" class="fi-rr-menu-dots-vertical"></span>
+    </nav>
+
+
+
+
+
+    <div id="msg" class="messagens">
+
+
+    </div>
+
+
+    <div class="msg_nova">
+        <input type="hidden" name="" id="env_msg" value="666" />
+        <input type="hidden" name="" id="rec_msg" value="4501" />
+        <textarea id="input"onchange="texte()"placeholder="Escreve uma messagem..."class="txt"name=""rows="1" cols="25"></textarea>
+
+
+
+        <button class="file"><span class="fi-rr-clip"></span></button>
+        <button onclick="sendMsg()" class="file"><span id="file" class="fi-rr-redo"></span></button>
+    </div>
+
+</div>
+
+
+
+
+<script>
+    var file = document.getElementById("file")
+    var input = document.getElementById("input")
+    var msg = document.getElementById("msg")
+    var env_msg = document.getElementById("env_msg")
+    var rec_msg = document.getElementById("rec_msg")
+    // msg.style.height=50
+    console.log(msg.style)
+    function texte() {
+        if (!input.value.trim() == "") {
+            file.innerHTML = "V"
+        } else {
+            file.innerHTML = "M"
+        }
+    }
+    //  console.log(😕)
+    var aaa = setInterval(texte, 250)
+
+    function start() {
+        alert(666)
+
+    }
+    function send() {
+        alert(input.value)
+    }
+
+
+
+
+
+
+</script>
+
+<script src="re.js" type="text/javascript" charset="utf-8"></script>
+
+
+
+
+
+
+</body>
+</html>
